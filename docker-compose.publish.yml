@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  publish:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    volumes:
+      - .:/workspace
+      - ~/.config/gh:/root/.config/gh:ro  # Mount gh credentials if available
+    working_dir: /workspace
+    command: ["/usr/local/bin/publish"]
+    environment:
+      - GH_TOKEN=${GH_TOKEN:-}

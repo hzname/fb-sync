@@ -1,0 +1,20 @@
+# fb-sync
+
+/sync-fb.cache
+/sync-fb.state
+*.log
+*.bak
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Build
+target/
+*.class
+*.jar
+
+# OS
+.DS_Store
+Thumbs.db
